@@ -1,0 +1,6 @@
+{
+  "name": "NeonMix",
+  "description": "Material You Expressive neon local music player with wallpaper-synced theming and recursive folder cataloging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

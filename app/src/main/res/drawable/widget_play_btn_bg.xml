@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Subtle outer cyan-magenta halo -->
+    <item>
+        <shape android:shape="oval">
+            <gradient
+                android:angle="135"
+                android:startColor="#5500F5D4"
+                android:endColor="#55FF2E93" />
+        </shape>
+    </item>
+    <!-- Glowing primary pill interior -->
+    <item
+        android:left="2dp"
+        android:top="2dp"
+        android:right="2dp"
+        android:bottom="2dp">
+        <shape android:shape="oval">
+            <gradient
+                android:angle="135"
+                android:startColor="#FF00F5D4"
+                android:endColor="#FFFF2E93" />
+            <stroke
+                android:width="0.8dp"
+                android:color="#66FFFFFF" />
+        </shape>
+    </item>
+</layer-list>

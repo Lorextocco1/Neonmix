@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Outer Neon LED Cyan/Magenta Rim Glow -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="26dp" />
+            <gradient
+                android:angle="135"
+                android:startColor="#6600F5D4"
+                android:centerColor="#449D4EDD"
+                android:endColor="#66FF2E93" />
+        </shape>
+    </item>
+
+    <!-- Frosted Obsidian Marble-Glass Surface -->
+    <item
+        android:left="1.5dp"
+        android:top="1.5dp"
+        android:right="1.5dp"
+        android:bottom="1.5dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="24.5dp" />
+            <gradient
+                android:angle="135"
+                android:startColor="#EB0B0F22"
+                android:centerColor="#ED121630"
+                android:endColor="#EB17142C" />
+            <stroke
+                android:width="0.8dp"
+                android:color="#30FFFFFF" />
+        </shape>
+    </item>
+</layer-list>
